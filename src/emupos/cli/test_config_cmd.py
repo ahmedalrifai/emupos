@@ -105,7 +105,7 @@ def test_validate_newer_schema(tmp_path: Path) -> None:
 def test_schema_is_json_schema() -> None:
     result = runner.invoke(app, ["config", "schema"])
     assert result.exit_code == 0
-    schema_url = json.loads(result.stdout)["$schema"]
+    schema_url: str = json.loads(result.stdout)["$schema"]
     host = urlparse(schema_url).hostname
     assert host is not None
     assert host == "json-schema.org" or host.endswith(".json-schema.org")
