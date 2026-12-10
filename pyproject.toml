@@ -23,7 +23,7 @@ classifiers = [
 # Every runtime dependency is justified in CONTRIBUTING.md ("Dependency budget").
 dependencies = [
     "fastapi>=0.141",
-    "pillow>=12.3",
+    "pillow>=13.0",
     "pydantic>=2.13",
     "python-barcode>=0.16",
     "pyyaml>=6.0.3",

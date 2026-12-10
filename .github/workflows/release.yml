@@ -107,7 +107,7 @@ jobs:
         with:
           name: dist
           path: dist
-      - uses: pypa/gh-action-pypi-publish@v1.14.2 # publishes attestations by default
+      - uses: pypa/gh-action-pypi-publish@v1.14.3 # publishes attestations by default
 
   publish-image:
     needs: [build, publish-pypi]
