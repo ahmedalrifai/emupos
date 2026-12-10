@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from urllib.parse import urlparse
 
 import pytest
 from typer.testing import CliRunner
@@ -104,7 +105,10 @@ def test_validate_newer_schema(tmp_path: Path) -> None:
 def test_schema_is_json_schema() -> None:
     result = runner.invoke(app, ["config", "schema"])
     assert result.exit_code == 0
-    assert "json-schema.org" in json.loads(result.stdout)["$schema"]
+    schema_url: str = json.loads(result.stdout)["$schema"]
+    host = urlparse(schema_url).hostname
+    assert host is not None
+    assert host == "json-schema.org" or host.endswith(".json-schema.org")
 
 
 def test_run_without_a_file(tmp_path: Path) -> None:
