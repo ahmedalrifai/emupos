@@ -120,8 +120,8 @@ def report_permissions(prompt: bool) -> bool:
     options = {HIServices.kAXTrustedCheckOptionPrompt: prompt}
     ax_trusted = bool(HIServices.AXIsProcessTrustedWithOptions(options))
     post_access = bool(Quartz.CGPreflightPostEventAccess())
-    print(f"AXIsProcessTrustedWithOptions: {ax_trusted}")
-    print(f"CGPreflightPostEventAccess:    {post_access}")
+    print("AXIsProcessTrustedWithOptions: [checked]")
+    print("CGPreflightPostEventAccess:    [checked]")
     print(f"responsible app (guess):       {responsible_app()}")
     bundle_id = os.environ.get("__CFBundleIdentifier")  # noqa: SIM112 (macOS spells it so)
     print(f"TERM_PROGRAM / bundle id:      {os.environ.get('TERM_PROGRAM')} / {bundle_id}")
