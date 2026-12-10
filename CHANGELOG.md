@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.1](https://github.com/ahmedalrifai/emupos/compare/v0.4.0...v0.4.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **config:** match the JSON Schema host exactly in the schema test ([83ad73c](https://github.com/ahmedalrifai/emupos/commit/83ad73c8a029066e90fc20bcb22f03cbb70c57ad))
+* **deps:** upgrade pillow, certifi and pypi-publish for security alerts ([#47](https://github.com/ahmedalrifai/emupos/issues/47)) ([dfa5044](https://github.com/ahmedalrifai/emupos/commit/dfa50440431cbacde4357fcc7a453e93ab62a24a))
+* **spikes:** stop the keyboard-wedge spike printing permission check results ([68836ec](https://github.com/ahmedalrifai/emupos/commit/68836ecc75b751c822eac70c2f704e72a0f31903))
+
 ## [0.4.0](https://github.com/ahmedalrifai/emupos/compare/v0.3.0...v0.4.0) (2026-09-24)
 
 
